@@ -21,6 +21,4 @@ Le script crée des liens symboliques vers ce dépôt. Un fichier existant est s
 | `vscode/keybindings.json` | Raccourcis clavier | idem |
 | `vscode/extensions.txt` | Extensions à installer (une par ligne) | installées par `install.sh` |
 
-## Règle
 
-Dépôt public : **aucun secret** (jeton, clé, mot de passe). Les identifiants vont dans Vaultwarden.
