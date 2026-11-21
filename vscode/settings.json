@@ -1,0 +1,6 @@
+{
+  "telemetry.telemetryLevel": "off",
+  "workbench.startupEditor": "none",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}

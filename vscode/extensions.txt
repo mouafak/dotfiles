@@ -1,0 +1,2 @@
+# Une extension par ligne, au format editeur.nom (ex. esbenp.prettier-vscode).
+# Vérifier qu'elle existe sur https://open-vsx.org (catalogue de code-server).

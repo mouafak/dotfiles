@@ -1,0 +1,5 @@
+# Jamais de secrets dans ce dépôt public
+.env
+*.key
+*.pem
+*.bak

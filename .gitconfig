@@ -1,0 +1,11 @@
+[user]
+	name = Mouafak
+	# Adresse « noreply » de GitHub pour ne pas publier ton vrai email :
+	# GitHub > Settings > Emails > « Keep my email addresses private »
+	email = 38103271+mouafak@users.noreply.github.com
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = false
