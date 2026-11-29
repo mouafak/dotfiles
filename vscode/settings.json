@@ -3,5 +3,6 @@
   "workbench.startupEditor": "none",
   "files.trimTrailingWhitespace": true,
   "files.insertFinalNewline": true,
-  "git.terminalAuthentication": false
+  "git.terminalAuthentication": false,
+  "claudeCode.preferredLocation": "panel"
 }

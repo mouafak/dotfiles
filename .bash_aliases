@@ -3,3 +3,9 @@
 
 alias ll='ls -alF'
 alias gs='git status'
+
+# Outils installés dans ~/.local/bin (Claude Code…)
+case ":$PATH:" in
+  *":$HOME/.local/bin:"*) ;;
+  *) export PATH="$HOME/.local/bin:$PATH" ;;
+esac
